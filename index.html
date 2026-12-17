@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f6fb"><title>TubeNotes AI — Learn beautifully</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="auth-screen" class="auth-screen">
+  <div class="auth-brand"><a class="logo" href="#"><span class="logo-icon">▶</span> TubeNotes <em>AI</em></a><span class="auth-tag">YOUR PERSONAL AI STUDY COMPANION</span></div>
+  <div class="auth-layout">
+    <div class="auth-intro"><span class="eyebrow">LEARN BEAUTIFULLY</span><h1>Your knowledge,<br><span class="gradient">beautifully organized.</span></h1><p>Sign in to turn lessons into clear notes, revision sheets and study resources.</p><div class="auth-points"><span>✦ Structured notes</span><span>◷ Smart timestamps</span><span>文 English · Hinglish · Hindi</span></div></div>
+    <section class="auth-card glass">
+      <div class="auth-tabs"><button class="auth-tab active" data-auth-mode="login">User login</button><button class="auth-tab" data-auth-mode="register">Create account</button><button class="auth-tab" data-auth-mode="developer">Developer</button></div>
+      <div id="auth-form-area">
+        <span class="eyebrow" id="auth-eyebrow">WELCOME BACK</span><h2 id="auth-title">Sign in to TubeNotes</h2><p class="auth-sub" id="auth-sub">Continue your learning journey.</p>
+        <form id="auth-form" novalidate>
+          <label class="auth-label" for="auth-name" id="auth-name-label" hidden>FULL NAME</label><input id="auth-name" class="auth-input" autocomplete="name" placeholder="Your name" hidden>
+          <label class="auth-label" for="auth-email">EMAIL ADDRESS</label><input id="auth-email" class="auth-input" type="email" autocomplete="username" placeholder="you@example.com" required>
+          <label class="auth-label" for="auth-password">PASSWORD</label><input id="auth-password" class="auth-input" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+          <p class="password-hint" id="password-hint" hidden>Use at least 10 characters, with uppercase, lowercase and a number.</p>
+          <button class="primary full auth-submit" id="auth-submit" type="submit">Sign in <b>→</b></button>
+        </form><p id="auth-message" class="auth-message" role="status"></p>
+        <p class="auth-security">Protected sessions · Passwords are securely hashed on the server</p>
+      </div>
+    </section>
+  </div>
+</section>
+<div id="app-shell" hidden>
+<header class="nav glass"><a class="logo" href="#"><span class="logo-icon">▶</span> TubeNotes <em>AI</em></a>
+<nav><button class="nav-btn active" data-page="home">Home</button><button class="nav-btn" data-page="create">Generate Notes</button><button class="nav-btn" data-page="history">History</button></nav>
+<div class="nav-right"><button id="theme" class="round" aria-label="Toggle dark mode">☼</button><span class="avatar">A</span><button id="menu" class="round mobile">☰</button></div></header>
+
+<main>
+<section id="home" class="page active">
+<div class="hero">
+<div class="hero-copy"><span class="eyebrow">✦ YOUR PERSONAL AI STUDY COMPANION</span>
+<h1>Turn any video into<br><span class="gradient">clear knowledge.</span></h1>
+<p>Transform YouTube lessons into beautifully structured notes, revision sheets and study resources — in the language you learn best.</p>
+<div class="checks"><span>✓ Topic-wise notes</span><span>✓ Smart timestamps</span><span>✓ Three languages</span></div>
+<button class="primary" data-open="create">Create my study notes <b>→</b></button>
+<div class="trust"><span class="avatars">✦　学　▶</span> <b>Learn at your pace.</b> Your video, your notes, your way.</div></div>
+<div class="art">
+<div class="orbit o1"></div><div class="orbit o2"></div>
+<div class="video-card float"><div class="thumbnail"><span class="play">▶</span><small>YOUTUBE LESSON</small></div><div class="video-meta"><b>Learn something new</b><span>18:42</span><small>Video → structured notes</small></div></div>
+<div class="note-card float2"><div class="note-top"><span>✧</span><b>PDF</b></div><h3>Your Study Notes</h3><i></i><i class="w70"></i><h4>01 &nbsp; Key concepts</h4><i></i><i class="w60"></i><h4>02 &nbsp; Important points</h4><i></i><i class="w70"></i><footer>✦ AI structured <span>6 pages</span></footer></div>
+<div class="chip chip-a"><b>文</b><span><strong>3 languages</strong><small>English · Hinglish · Hindi</small></span></div>
+<div class="chip chip-b"><b>◷</b><span><strong>Smart timestamps</strong><small>Jump to key moments</small></span></div></div>
+<div class="hero-bottom"><span><b>01</b> Paste a video link</span><span><b>02</b> Choose your language</span><span><b>03</b> Download your notes</span><small>MADE FOR BETTER LEARNING ↓</small></div></div>
+
+<section class="features"><div class="section-title"><span class="eyebrow">MADE FOR THE WAY YOU LEARN</span><h2>More than a summary.<br><span class="gradient">A better way to study.</span></h2><p>Everything you need to turn watching into understanding.</p></div>
+<div class="feature-grid"><article><b class="ico lavender">▤</b><h3>Structured notes</h3><p>Clear headings, subtopics, definitions and examples — organized automatically.</p></article><article><b class="ico peach">◷</b><h3>Clickable timestamps</h3><p>Revisit the exact moment a concept is explained with topic-linked timestamps.</p></article><article><b class="ico mint">文</b><h3>Your language</h3><p>Learn in English, Hinglish or Hindi with readable, consistent formatting.</p></article><article><b class="ico blue">✧</b><h3>Revision-ready</h3><p>Get key takeaways, quick revision points and an optional practice quiz.</p></article></div></section>
+<section class="steps-section"><div><span class="eyebrow">A SIMPLE THREE-STEP FLOW</span><h2>From play button<br>to <span class="gradient">PDF in minutes.</span></h2></div><div class="steps"><article><small>01</small><b>↗</b><h3>Share your video</h3><p>Paste a public YouTube link. We check whether captions or a transcript are available.</p></article><article><small>02</small><b>✧</b><h3>Make it yours</h3><p>Choose a language and the level of detail that suits your study session.</p></article><article><small>03</small><b>↓</b><h3>Keep the knowledge</h3><p>Preview your notes and export a clean PDF for later revision.</p></article></div></section>
+<div class="cta glass"><div><span class="eyebrow">READY WHEN YOU ARE</span><h2>Your next lesson deserves<br>great notes.</h2><p>Start with a video. Leave with a study resource.</p></div><button class="primary" data-open="create">Generate my notes →</button></div>
+</section>
+
+<section id="create" class="page workspace">
+<div class="workspace-head"><div><span class="eyebrow">YOUR STUDY WORKSPACE</span><h1>Create <span class="gradient">study notes.</span></h1><p>One video is all it takes to get started.</p></div><span class="private">✦ Private workspace</span></div>
+<div class="columns"><section class="panel glass">
+<div class="panel-heading"><b class="number">1</b><div><h2>Add a YouTube video</h2><p>Paste the link to a video you want to learn from.</p></div></div>
+<label class="label" for="url">YOUTUBE VIDEO URL</label><div class="url-box"><span>↗</span><input id="url" type="url" placeholder="https://www.youtube.com/watch?v=..."><button id="paste">Paste</button></div>
+<div id="preview" class="preview"><span class="play small">▶</span><div><b>Your video preview</b><small>Video details will appear here</small></div></div>
+<hr>
+<div class="panel-heading"><b class="number">2</b><div><h2>Choose your PDF language</h2><p>Pick the language that feels natural to you.</p></div></div>
+<div class="languages"><button class="language selected" data-lang="English"><b>EN</b><strong>English</strong><small>Professional</small><i>✓</i></button><button class="language" data-lang="Hinglish"><b>Hi</b><strong>Hinglish</strong><small>Hindi + English</small><i>✓</i></button><button class="language" data-lang="Hindi"><b>हि</b><strong>Hindi</strong><small>देवनागरी</small><i>✓</i></button></div>
+<hr>
+<div class="panel-heading"><b class="number">3</b><div><h2>Choose note style</h2><p>How much detail do you need?</p></div></div>
+<div class="styles"><label class="style active"><input type="radio" name="style" value="Detailed notes" checked><span><b>Detailed notes</b><small>Topic-wise explanations, examples & timestamps</small></span></label><label class="style"><input type="radio" name="style" value="Quick revision"><span><b>Quick revision</b><small>Concise points, definitions & key takeaways</small></span></label></div>
+<div class="extras"><label><input type="checkbox" id="quiz" checked> Include 10-question quiz</label><label><input type="checkbox" id="glossary" checked> Include glossary</label></div>
+<button id="generate" class="primary full">Generate study notes <b>✦</b></button><p id="status" class="status" role="status"></p><small class="fine">You should have permission to use the video content.</small></section>
+<aside><section class="panel glass include"><span class="eyebrow">YOUR PDF WILL INCLUDE</span><h2>A study guide,<br>made for you.</h2><ul><li>✓ Organized topic outline</li><li>✓ Key concepts & definitions</li><li>✓ Important timestamps</li><li>✓ Summary & takeaways</li><li>✓ Revision-friendly layout</li></ul><div class="paper"><b>YOUR NOTES <span>PDF</span></b><i></i><i class="w70"></i><h4></h4><i></i><i class="w60"></i><h4></h4><i></i></div></section>
+<div class="tip"><b>✦ &nbsp; Good to know</b><p>Some videos don't have accessible captions. If a transcript can't be retrieved, you'll be able to provide one manually.</p></div></aside></div>
+<section id="result" class="panel glass result hidden"><div class="result-head"><div><span class="eyebrow">YOUR NOTES PREVIEW</span><h2 id="result-title">Study notes</h2><p id="result-meta"></p></div><button id="download" class="secondary">↓ Download PDF</button></div><div id="notes" class="notes"></div></section>
+</section>
+
+<section id="developer" class="page workspace">
+  <div class="workspace-head"><div><span class="eyebrow">DEVELOPER PORTAL</span><h1>Project <span class="gradient">overview.</span></h1><p>Account and application overview. Developer access is separate from user accounts.</p></div><span class="private">✦ Administrator access</span></div>
+  <div class="developer-stats"><article class="panel glass"><small>TOTAL ACCOUNTS</small><strong id="dev-user-count">—</strong></article><article class="panel glass"><small>REGISTERED USERS</small><strong id="dev-regular-count">—</strong></article><article class="panel glass"><small>DEVELOPER ACCOUNTS</small><strong id="dev-admin-count">—</strong></article></div>
+  <section class="panel glass"><div class="result-head"><div><span class="eyebrow">ACCOUNT DIRECTORY</span><h2>Registered accounts</h2></div><button id="refresh-users" class="secondary">↻ Refresh</button></div><div id="developer-users" class="developer-users"><p class="auth-sub">Loading account directory…</p></div></section>
+</section>
+<section id="history" class="page workspace"><div class="workspace-head"><div><span class="eyebrow">YOUR LIBRARY</span><h1>Learning <span class="gradient">history.</span></h1><p>Your recent note sessions on this device.</p></div><button class="secondary" data-open="create">＋ New notes</button></div><div id="history-list" class="panel glass history-list"><div class="empty"><span>▤</span><h3>Your library is ready</h3><p>Generated study sessions will appear here.</p><button class="primary" data-open="create">Create your first notes →</button></div></div></section>
+</main>
+<footer><a class="logo" href="#"><span class="logo-icon">▶</span> TubeNotes <em>AI</em></a><span>Make every minute of learning count.</span><span>© 2026 TubeNotes AI</span></footer>
+<script src="script.js"></script></body></html>
